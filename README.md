@@ -5,10 +5,10 @@ This repository contains my solutions to all 75 problems in the LeetCode 75 Stud
 
 ## My Information
 
-- **Name: ** Meaza Mamaye
-- **ID: ** UGR/5196/17
-- **Section: ** 3
-- **LeetCode UserName: **
+- **Name:** Meaza Mamaye
+- **ID:** UGR/5196/17
+- **Section:** 3
+- **LeetCode UserName:**
 
 ## Repository Structure
 
